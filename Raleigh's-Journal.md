@@ -10,3 +10,4 @@
 
 1/24/15 Was able to get legacy software working and got familiar with how everything worked and able to create own choreography for a song. ~ 2 hours
 
+2/9/15 Created gant chart with team and brainstormed who would be doing what for the following week ~ 1 hour.
