@@ -12,11 +12,11 @@
 
 1/27/15 Looking into how the javafx gui is set up. ~ 1 hour
 
-1/2/15 Working with team on design document ~ 1 hour
+2/2/15 Working with team on design document ~ 1 hour
 
-1/6/15 Meeting with group. 1 hour
+2/6/15 Meeting with group. 1 hour
 
-1/10/15 Still looking into how code is laid out ~ .5 hours
+2/8/15 Still looking into how code is laid out ~ .5 hours
 
 2/9/15 Created gant chart with team and brainstormed who would be doing what for the following week ~ 1 hour.
 
