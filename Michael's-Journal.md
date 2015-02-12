@@ -1,11 +1,11 @@
-1/7  8pm - 10pm  Watched Javafx tutorials and coded along</br>
-1/9  7pm - 10pm  Read through source code and included "starter files"</br>
-1/13 12pm - 1pm Reviewed source code and files for meeting</br>
-1/13 1pm - 2:30pm  Meeting with project sponsor. Discussed the current state of the project and what needs to be            done.</br>
-1/14 3pm - 4pm  Writing the prospectus with the team
-1/23 10am - 10:30am  Met with Danny Selgo to discuss the issues with the deliverable.
-1/25 12pm - 2pm  Figured out issue with program start up. Recompiled new version. Also found reason for JavaFX errors on startup.
-1/26 4pm - 5:30pm  Met with group to finish the design document.
-2/6  4pm - 5pm  Meeting with sponsor and professor.
-2/9  4pm - 5pm  Meeting to put together Gannt chart.
-2/11 6pm - 8pm  Visual Comparisons of old and new software.  Colors and Animations are very off.
+1/7  8pm - 10pm  Watched Javafx tutorials and coded along <br>
+1/9  7pm - 10pm  Read through source code and included "starter files"<br>
+1/13 12pm - 1pm Reviewed source code and files for meeting<br>
+1/13 1pm - 2:30pm  Meeting with project sponsor. Discussed the current state of the project and what needs to be            done.<br>
+1/14 3pm - 4pm  Writing the prospectus with the team<br>
+1/23 10am - 10:30am  Met with Danny Selgo to discuss the issues with the deliverable.<br>
+1/25 12pm - 2pm  Figured out issue with program start up. Recompiled new version. Also found reason for JavaFX errors on startup.<br>
+1/26 4pm - 5:30pm  Met with group to finish the design document.<br>
+2/6  4pm - 5pm  Meeting with sponsor and professor.<br>
+2/9  4pm - 5pm  Meeting to put together Gannt chart.<br>
+2/11 6pm - 8pm  Visual Comparisons of old and new software.  Colors and Animations are very off.<br>
