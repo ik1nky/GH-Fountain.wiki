@@ -20,4 +20,4 @@
 
 2/9/15 Created gant chart with team and brainstormed who would be doing what for the following week ~ 1 hour.
 
-2/11/15 Visual testing with Reflections of Earth and shake it off songs. ~ 2 hours
+2/11/15 Visual testing with Reflections of Earth. ~ 2 hours
