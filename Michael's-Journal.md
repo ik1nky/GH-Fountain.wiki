@@ -9,3 +9,4 @@
 2/6  4pm - 5pm  Meeting with sponsor and professor.<br>
 2/9  4pm - 5pm  Meeting to put together Gannt chart.<br>
 2/11 6pm - 8pm  Visual Comparisons of old and new software.  Colors and Animations are very off.<br>
+2/12 8:30pm - 10:30pm  Created UML diagram showing general method layout, inheritance, class methods, and class constructors.
