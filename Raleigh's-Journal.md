@@ -6,25 +6,27 @@
 
 1/14/15 Worked with group on prospectus for 1 hour
 
-1/19/15 Attempted to get a working java version working on macbook but was unable to do so. ~ 1.5 hours.
+1/19/15 Attempted to get a working java version working on macbook but was unable to do so. 1.5 hours.
 
-1/24/15 Was able to get legacy software working and got familiar with how everything worked and able to create own choreography for a song. ~ 2 hours
+1/24/15 Was able to get legacy software working and got familiar with how everything worked and able to create own choreography for a song. 2 hours
 
 1/25/15 Spoke to Michael and was able to get code to compile correctly with javafx fix. 1 hour
 
-1/27/15 Looking into how the javafx GUI is set up. ~ 1 hour
+1/27/15 Looking into how the javafx GUI is set up. 1 hour
 
-2/2/15 Working with team on design document ~ 1 hour
+2/2/15 Working with team on design document. 1 hour
 
 2/6/15 Meeting with group. 1 hour
 
-2/8/15 Still looking into how code is laid out ~ .5 hours
+2/8/15 Still looking into how code is laid out. .5 hours
 
-2/9/15 Created gant chart with team and brainstormed who would be doing what for the following week ~ 1 hour.
+2/9/15 Created gant chart with team and brainstormed who would be doing what for the following week 1 hour.
 
-2/11/15 Visual testing with Reflections of Earth. ~ 2 hours
+2/11/15 Visual testing with Reflections of Earth. 2 hours
 
-2/12/15 Finished visual testing of Reflections of Earth, Shake it off and started visual testing of the one by one test program. ~ 3 hours
+2/12/15 Finished visual testing of Reflections of Earth, Shake it off and started visual testing of the one by one test program. 3 hours
 https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/edit?usp=sharing
 
-2/13/15 Meeting with sponsor. ~ 1 hour
+2/13/15 Meeting with sponsor. 1 hour
+
+2/15/15 Working on Milestone and finished visual testing on songs "Reflections of Earth", "Shake it Off" and the one by one test program 2.5 hours
