@@ -7,4 +7,10 @@ Journal
 
 2/6:  4:00 to 5:30: Met with Musical Fountain Sponsors and Engelsma at library.  
 
-2/9:  4:00 to 5:00: Created Gannt Chart with Team Members at Arch Lab.
+2/9:  4:00 to 5:00: Created Gannt Chart with Team Members at Arch Lab.  
+
+2/13: 4:00 to 5:00: Met with sponsors at Seidman. Received detailed list of high and low priority bugs and features to implement from sponsors. Discussed milestone with group members.
+
+2/14: 10:00 to 12:00: Visually compared new and old software running the same song. Observed same differences seen by teammates.  
+
+2/15: 5:30 to 7:30: Worked on milestone 1 report at Arch Lab.
