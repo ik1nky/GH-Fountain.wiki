@@ -13,4 +13,6 @@ Journal
 
 2/14: 10:00 to 12:00: Visually compared new and old software running the same song. Observed same differences seen by teammates.  
 
-2/15: 5:30 to 7:30: Worked on milestone 1 report at Arch Lab.
+2/15: 5:30 to 6:30: Worked on milestone 1 report at Arch Lab.  
+
+2/15 9:30 to 10:30: Continued work on milestone 1 at home.
