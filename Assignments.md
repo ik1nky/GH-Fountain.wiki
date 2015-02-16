@@ -2,3 +2,4 @@
 [Design Doc](https://docs.google.com/document/d/1yzSg4kWnGDO_Qnn-KVSdu222q8XoUfWRYMk8v3NGaqQ/edit?usp=sharing)<br>
 [Gantt Chart](https://docs.google.com/spreadsheets/d/10ncnpnPZpkuCY-MOiiFSx1rJM3LHYtOF7iEpjWA21Wg/edit?usp=sharing)<br>
 [Milestone 1](https://docs.google.com/a/mail.gvsu.edu/document/d/1IIR0m7uFUPYYUT33Puy7LM-tRnQP_JVpPxRPgWgDTL8/edit?usp=sharing)<br>
+[Milestone 1 Presentation](https://docs.google.com/a/mail.gvsu.edu/presentation/d/1vm-l8Dior3MeO9n13kZyhUiyu5RVA_OGABl7REcyMHE/edit?usp=sharing)<br>
