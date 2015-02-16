@@ -18,3 +18,4 @@
 7. No loading bar/screen when opening music/ctl files<br>
 8. Allow the time delays to be edited<br>
 9. Split simulation cannot be rejoined<br>
+10. Each channel with stereo audio is out of sync.<br>
