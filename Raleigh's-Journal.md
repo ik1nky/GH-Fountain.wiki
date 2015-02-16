@@ -29,4 +29,4 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 2/13/15 Meeting with sponsor. 1 hour
 
-2/15/15 Working on Milestone and finished visual testing on songs "Reflections of Earth", "Shake it Off" and the one by one test program 2.5 hours
+2/15/15 Working on Milestone and finished visual testing on songs "Reflections of Earth", "Shake it Off" and the one by one test program. 3 hours
