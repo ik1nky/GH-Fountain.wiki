@@ -14,3 +14,6 @@
 
 **2/15 8:00pm - 9:30pm**  Reorganized the project's Github<br>
 **9:30pm - 11pm**  Created Milestone 1 presentation.<br><br>
+
+**2/19 5:30pm - 8:30pm**  Worked on Auto commenting feature<br><br>
+**2/20 9am - 1:30pm**  Worked on Auto commenting feature and getting debug to display<br><br>
