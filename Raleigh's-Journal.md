@@ -37,4 +37,4 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 2/22/15 Continued to work on the hashmap for the auto commenter.  Figured out how data section interacted with opcodes to continue later. 1 hour
 
-2/23/15 Finished creating several hashmaps and sent over to Grand Haven and Apex to have it looked over to confirm the correct logic for bug fixing. 3 hours
+2/23/15 Finished creating several hashmaps and sent over to Grand Haven and Apex to have it looked over to confirm the correct logic for bug fixing. 2.5 hours
