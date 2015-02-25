@@ -39,4 +39,4 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 2/23/15 Finished creating several hashmaps and sent over to Grand Haven and Apex to have it looked over to confirm the correct logic for bug fixing. 1.5 hours
 
-2/24/15 Started to form data comments for autocommenter. 1 hour
+2/24/15 Finished building data comment for the auto-comment-er. 2 hours
