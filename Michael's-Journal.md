@@ -19,4 +19,5 @@
 **2/20 8am - 1:30pm**  Worked on Auto commenting feature and getting debug to display<br>
 **3:30pm - 4:30pm**  Meeting with client<br><br>
 
-**2/23 9:15pm - 10:40pm**  Attempted to add comments to screen. Added comments(data structure not just commenting) to the FCW object.
+**2/23 9:15pm - 10:40pm**  Attempted to add comments to screen. Added comments(data structure not just commenting) to the FCW object.<br><br>
+**2/26 3:30pm - 6:30pm**  Pair programmed with Raleigh. We fixed the peacock and voice simulation errors.<br>
