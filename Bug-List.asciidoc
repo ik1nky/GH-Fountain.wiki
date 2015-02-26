@@ -1,5 +1,5 @@
 **High Priority**<br>
-~~1. Peacock not working, back curtain fires instead~~<br>
+1. Peacock not working, back curtain fires instead<br>
 2.0. Voice not working<br>
 2.1. Voice not placed correctly on the timeline<br>
 2.2. Voice appends commands rather than replacing them<br>
