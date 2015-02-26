@@ -7,6 +7,7 @@
 4. Water sliders do not update correctly<br>
 5. Colors on simulation don't match the colors on timeline<br>
 6. Simulation does not respond to water slider changed while paused, but it should<br>
+7. Some songs load and the choreography/simulation run at 10x speed.<br>
 
 <br>**Low Priority**<br>
 1. CS window cannot be sized once the simulation is split<br>
