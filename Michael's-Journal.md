@@ -21,4 +21,4 @@
 
 **2/23 9:15pm - 10:40pm**  Attempted to add comments to screen. Added comments(data structure not just commenting) to the FCW object.<br><br>
 **2/26 3:30pm - 7:00pm**  Pair programmed with Raleigh. We fixed the peacock and voice simulation errors.<br>
-**2/26 9:00pm - 10:00pm**  Worked on commenting system, including the data portion of FCWs into the comments.
+**9:00pm - 10:00pm**  Worked on commenting system, including the data portion of FCWs into the comments.
