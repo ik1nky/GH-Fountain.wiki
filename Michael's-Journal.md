@@ -23,5 +23,7 @@
 **2/26 3:30pm - 7:00pm**  Pair programmed with Raleigh. We fixed the peacock and voice simulation errors.<br>
 **9:00pm - 10:00pm**  Worked on commenting system, including the data portion of FCWs into the comments.<br><br>
 **2/27 3:30pm - 4:30pm** Meeting with sponsor<br><br>
-**3/5 8:30pm - 11:30pm** Worked on updating the color pallette
+**3/5 8:30pm - 11:30pm** Worked on updating the color pallette<br><br>
+**3/6 10:30am - 3:30pm** Worked on fixing simulation colors. Updated the color palette further.<br>
+**3:30pm - 4:30pm** Meeting with sponsor<br>
 
