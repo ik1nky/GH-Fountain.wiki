@@ -44,3 +44,6 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 2/26/15 Pair programed with Michael to fix peacock bug, spout(voice) bug and time displaying in correct format. 3.5 hours
 
 2/27/15 Meeting with client to discuss progress and a couple of remaining questions answered. 1 hour
+
+3/6/15 Pair programing with Michael to fix color bugs. 4.5 hours 
+Meeting with client. 1 hour
