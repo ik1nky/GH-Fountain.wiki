@@ -11,9 +11,9 @@
 
 <br>**Low Priority**<br>
 1. CS window cannot be sized once the simulation is split<br>
-2. Remove water time delay<br>
+2. ~~Remove water time delay~~<br>
 3. Front curtain is the same graphic as the back curtain<br>
-4. CTL file does not auto-load<br>
+4. ~~CTL file does not auto-load~~<br>
 5. Mouse over timeout is too short<br>
 6. Adding a channel doesn't appear in the correct order<br>
 7. No loading bar/screen when opening music/ctl files<br>
