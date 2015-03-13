@@ -47,4 +47,4 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 3/6/15 Pair programing with Michael to fix color bugs. 4.5 hours / Meeting with client. 1 hour.
 
-3/12/15 Pair programming with Michael to fix more color. 3 hours during the day.
+3/12/15 Pair programming with Michael to fix more color. 3 hours during the day. 2 hours at night through hangouts.
