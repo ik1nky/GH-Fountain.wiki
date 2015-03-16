@@ -15,4 +15,27 @@ Journal
 
 2/15: 5:30 to 6:30: Worked on milestone 1 report at Arch Lab.  
 
-2/15 9:30 to 10:30: Continued work on milestone 1 at home.
+2/15 9:30 to 10:30: Continued work on milestone 1 at home.  
+
+2/20 3:30 to 4:30: Meeting with Sponsor  
+
+2/23 7:00 to 8:30: Sliders greyed out before ctl file opened, combined open music and open ctl.
+
+2/27 3:30 to 4:30: Meeting with Sponsor  
+
+3/1 2:00 to 3:30: Missed a slider, its greyed out too now, also fixed opening music and ctl code
+
+3/3 6:00 to 8:00: Refactoring code
+
+3/4 6:00 to 8:00: Refactoring code
+
+3/5 6:00 to 8:00: Refactoring code
+
+3/6 3:30 to 4:30: Meeting with Sponsor  
+
+3/13 3:30 to 4:30: Meeting with Sponsor
+
+3/15 8:00 to 11:00: Worked on Milestone 2  
+
+3/16 2:00 to 4:00: Finished working on Milestone 2
+
