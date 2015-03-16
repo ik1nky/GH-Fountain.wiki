@@ -28,5 +28,5 @@
 **3:30pm - 4:30pm** Meeting with sponsor<br><br>
 **3/12 2:oopm - 5pm** Worked on removing the op codes 49,50,51 and manually replacing their function<br>
 **6:30pm - 11:30pm** Continued to work on the opcodes 49.50.51. They are deeply rooted in the program and therefore cannot be removed. Started working on a fix to their previous issues.<br><br>
-**3/13 1:30pm - 2:00pm** Attempted to make the hover text duration longer. This is not supported in JavaFX in Java 8 and will be supported in Java 9.<br>
+**3/13 12:30pm - 3:30pm** Attempted to make the hover text duration longer. This is not supported in JavaFX in Java 8 and will be supported in Java 9. Also continued work on getting the op codes reverted to work with 49,50,51. Using new algorithm in the fill spaces method to do this.<br>
 **3:30pm - 4:15pm** Meeting with sponsor<br><br>
