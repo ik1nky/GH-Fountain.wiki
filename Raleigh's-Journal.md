@@ -53,4 +53,6 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 3/15/15 Worked on our milestone with the group. 2 hours.
 
+3/16/15 Worked with team on milestone presentation and prepared on what we all were going to talk about. 1 hour.
+
 3/18/15 Team programed with Michael in preparation for our meeting. 2.5 hours. Meeting with client. 1 hour.
