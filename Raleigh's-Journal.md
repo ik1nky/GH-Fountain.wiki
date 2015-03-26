@@ -57,4 +57,5 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 3/18/15 Team programed with Michael in preparation for our meeting. 2.5 hours. Meeting with client. 1 hour.
 
-3/25/15 Switched "Shake It Off" and "Reflections of Earth" to not contain opcodes 49, 50 and 51.  Also did visual testing on the songs to see if errors still remained.  1 hour.
+3/25/15 Switched "Shake It Off" and "Reflections of Earth" to not contain opcodes 49, 50 and 51.  Also did visual testing on the songs to see if errors still remained.  1 hour. '\n'
+Trying to test each individual feature to find bugs related with the base function of the program found issue with saving new shows. 1 hour.
