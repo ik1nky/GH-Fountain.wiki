@@ -32,3 +32,8 @@
 **3:30pm - 4:15pm** Meeting with sponsor<br><br>
 **3/15 8:00pm - 9:30pm** Met with group to work on milestone 2 report<br><br>
 **3/16 3:00pm - 3:50pm** Met with group to go over milestone 2 presentation<br><br>
+**3/18 12:00pm - 1:00pm** Worked on correcting the lighting issues.<br>
+**5:30pm - 8:00pm** Continued working on correcting the lighting issues further.<br>
+**8:00pm - 9:00pm** Met with sponsor<br><br>
+**3/25 3:30pm - 4:30pm** Began work on tool that will allow future programmers to specify outdated op codes. These will be replaced with whatever op codes they specify.<br>
+**6:00pm - 12:00am** Worked on Fixing the timeline syncing issues, removing the beat marks, adjusting the UI of the sliders, and attempting to add an actuation line to the light timeline.<br><br>
