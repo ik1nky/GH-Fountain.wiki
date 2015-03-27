@@ -1,15 +1,16 @@
 **High Priority**<br>
-1. ~~Peacock not working, back curtain fires instead~~<br>
-2.0. ~~Voice not working~~<br>
-2.1. Voice not placed correctly on the timeline<br>
-2.2. Voice appends commands rather than replacing them<br>
-3. ~~Timeline not in sync with the simulation~~<br>
-4. Water sliders do not update correctly<br>
-5. ~~Colors on simulation don't match the colors on timeline~~<br>
-6. Simulation does not respond to water slider changed while paused, but it should<br>
+1. ~~Peacock not working, back curtain fires instead.~~<br>
+2.0. ~~Voice not working.~~<br>
+2.1. Voice not placed correctly on the timeline.<br>
+2.2. Voice appends commands rather than replacing them.<br>
+3. ~~Timeline not in sync with the simulation.~~<br>
+4. Water sliders do not update correctly.<br>
+5. ~~Colors on simulation don't match the colors on timeline.~~<br>
+6. Simulation does not respond to water slider changed while paused, but it should.<br>
 7. ~~Some songs load and the choreography/simulation run at 10x speed.~~<br>
-8. Add a moving red line to distinguish the actuation point<br>
-9. Parse out 49,50,51,52 and replace with their corresponding op codes<br>
+8. Add a moving red line to distinguish the actuation point.<br>
+9. Parse out 49,50,51,52 and replace with their corresponding op codes.<br>
+10. Errors being thrown when trying to draw spout in now program.<br>
 
 <br>**Low Priority**<br>
 1. ~~CS window cannot be sized once the simulation is split~~<br>
