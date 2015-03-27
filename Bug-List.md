@@ -6,7 +6,7 @@
 3. ~~Timeline not in sync with the simulation.~~<br>
 4. ~~Water sliders do not update correctly.~~<br>
 5. ~~Colors on simulation don't match the colors on timeline.~~<br>
-6. Simulation does not respond to water slider changed while paused, but it should.<br>
+6. ~~Simulation does not respond to water slider changed while paused, but it should.~~<br>
 7. ~~Some songs load and the choreography/simulation run at 10x speed.~~<br>
 8. ~~Add a moving red line to distinguish the actuation point.~~<br>
 9. ~~Parse out 49,50,51,52 and replace with their corresponding op codes.~~<br>
