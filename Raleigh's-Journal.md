@@ -57,8 +57,8 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 3/18/15 Team programed with Michael in preparation for our meeting. 2.5 hours. Meeting with client. 1 hour.
 
-3/25/15 Switched "Shake It Off" and "Reflections of Earth" to not contain opcodes 49, 50 and 51.  Also did visual testing on the songs to see if errors still remained.  1 hour.
+3/25/15 Switched "Shake It Off" and "Reflections of Earth" to not contain opcodes 49, 50 and 51.  Also did visual testing on the songs to see if errors still remained.  1 hour.<br>
 Trying to test each individual feature to find bugs related with the base function of the program found issue with saving new shows either the menu item is greyed out or it will not save new changes to a show. 1 hour.
 
-3/26/15 Testing save feature / re-enabled the save ctl file menu item.  Found issue with timeline showing colors on the timeline but not saving correctly.  Also has an issue with was caused by all module lights being loaded at the same time in the file it will paint all modules instead of just one.  This can be fixed by just appending 00:00:0017-000 then 00:00:1018-000 ... ect until all modules have been set to zero this will also force the module into the timeline. 3 hours.
+3/26/15 Testing save feature / re-enabled the save ctl file menu item.  Found issue with timeline showing colors on the timeline but not saving correctly.  Also has an issue with was caused by all module lights being loaded at the same time in the file it will paint all modules instead of just one.  This can be fixed by just appending 00:00:0017-000 then 00:00:1018-000 ... ect until all modules have been set to zero this will also force the module into the timeline. 3 hours.<br>
 Meeting with Client. 1 hour.
