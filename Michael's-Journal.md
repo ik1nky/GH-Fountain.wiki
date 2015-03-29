@@ -6,6 +6,7 @@
 **1/23 10am - 10:30am**  Met with Danny Selgo to discuss the issues with the deliverable.<br><br>
 **1/25 12pm - 2pm**  Figured out issue with program start up. Recompiled new version. Also found reason for JavaFX errors on startup.<br><br>
 **1/26 4pm - 5:30pm**  Met with group to finish the design document.<br><br>
+**2/2  3mp - 4pm** Worked with team on the design document<br><br>
 **2/6  4pm - 5pm** Meeting with sponsor and professor.<br><br>
 **2/9  4pm - 5pm**  Meeting to put together Gannt chart.<br><br>
 **2/11 6pm - 8pm** Visual Comparisons of old and new software.  Colors and Animations are very off.<br><br>
