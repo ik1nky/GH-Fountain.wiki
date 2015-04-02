@@ -66,3 +66,5 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 3/29/15 Talked about UI design critique with Michael. 1 hour.
 
 3/30/15 Presented UI and received feedback as well as gave other groups feedback. 1 hour.
+
+4/2/15 Trying to find where the NullPointer is coming from when trying to append Spout / Voice.  Narrowed it down to getCommandsForAction in FCWLib from command table.  But I can't seem to find the exact spot or the actual data that breaks it. 2 hours. (I will look into this issue later on today)
