@@ -67,4 +67,4 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 3/30/15 Presented UI and received feedback as well as gave other groups feedback. 1 hour.
 
-4/2/15 Trying to find where the NullPointer is coming from when trying to append Spout / Voice.  Narrowed it down to getCommandsForAction in FCWLib from command table.  But I can't seem to find the exact spot or the actual data that breaks it. 2 hours. (I will look into this issue later on today)
+4/2/15 Trying to find where the NullPointer is coming from when trying to append Spout / Voice.  Narrowed it down to getCommandsForAction in FCWLib from command table.  But I can't seem to find the exact spot or the actual data that breaks it. 2 hours. (I will look into this issue later on today)<br>Testing sweeps, running the sweep test will be a good showing of whats actually going on but they all seem to be at different speeds I believe but the first 4 go in order and the last 3 may just reuse a speed from an earlier command. 1 hour.
