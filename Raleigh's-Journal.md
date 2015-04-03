@@ -67,4 +67,6 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 3/30/15 Presented UI and received feedback as well as gave other groups feedback. 1 hour.
 
-4/2/15 Trying to find where the NullPointer is coming from when trying to append Spout / Voice.  Narrowed it down to getCommandsForAction in FCWLib from command table.  But I can't seem to find the exact spot or the actual data that breaks it. (I will look into this issue later on today) 2hours.<br>Testing sweeps, the speeds all seem to be working properly with the past opcodes! 1.5 hour.
+4/2/15 Trying to find where the NullPointer is coming from when trying to append Spout / Voice.  Narrowed it down to getCommandsForAction in FCWLib from command table.  But I can't seem to find the exact spot or the actual data that breaks it. (I will look into this issue later on today) 2hours.<br>Testing sweeps, the speeds all seem to be working properly with the past opcodes! 1.5 hours.
+
+4/3/15 Hand writing more sweep tests.  They seem to work fine when left and right are sweeping together between any limit, screen looks a bit funny for some sweeps but they work.  Run into issue where program either lags or starts to crash with holding one sweep and sweeping the other from limits.  Will test more. 2 hours.
