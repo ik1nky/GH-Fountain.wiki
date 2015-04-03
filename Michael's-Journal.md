@@ -41,4 +41,6 @@
 **3/27 9:30a - 2:00p** Made the CTL update tool that allows outdated opcodes to be replaced or deleted.<br>
 **3:30pm - 4:00pm** Met with sponsor.<br><br>
 **3/29 12:30pm - 1:45pm** Made the UI guide for the design critique.<br><br>
-**4/1 3:30pm - 7:45pm** Worked on re-ording the light channels and fixing an issue from the last commit that caused the entire program to lag heavily.
+**4/1 3:30pm - 7:45pm** Worked on re-ording the light channels and fixing an issue from the last commit that caused the entire program to lag heavily.<br><br>
+**4/3 10am - 3pm**  Worked on updating the channel order/grouping, fixing issues with the voice, and other minor changes. <br>
+**3:30pm - 4:30pm** Meeting with sponsor.
