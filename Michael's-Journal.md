@@ -43,4 +43,6 @@
 **3/29 12:30pm - 1:45pm** Made the UI guide for the design critique.<br><br>
 **4/1 3:30pm - 7:45pm** Worked on re-ording the light channels and fixing an issue from the last commit that caused the entire program to lag heavily.<br><br>
 **4/3 10am - 3pm**  Worked on updating the channel order/grouping, fixing issues with the voice, and other minor changes. <br>
-**3:30pm - 4:30pm** Meeting with sponsor.
+**3:30pm - 4:30pm** Meeting with sponsor.<br><br>
+**4/7 11:30pm - 1:00pm** Worked on keeping default light channels in the timeline when a ctl is loaded. <br>
+**5:30pm - 7:00pm** Worked on the Milestone 3 paper <br><br>
