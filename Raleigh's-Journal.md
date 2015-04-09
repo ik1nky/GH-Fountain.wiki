@@ -75,4 +75,4 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 4/8/15 Finished preparing for milestone 3 presentation. 1 hour.
 
-4/9/15 Working on fixing sweeps. 2 hours.
+4/9/15 Working on fixing sweeps. 3 hours.
