@@ -39,3 +39,16 @@ Journal
 
 3/16 2:00 to 4:00: Finished working on Milestone 2
 
+3/18 8:00 to 9:00: Meeting with Sponsor
+
+3/27 3:30 to 4:30: Meeting with Sponsor
+
+3/31 6:00 to 8:00: Refactoring Code
+
+4/1 3:30 to 5:30: Worked with Michael
+
+4/3 3:30 to 4:30: Meeting with Sponsor
+
+4/7 6:00 to 8:00: Worked on Milestone 3
+
+4/8 3:00 to 4:00: Worked on Milestone 3
