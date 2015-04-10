@@ -71,7 +71,7 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 4/3/15 Hand writing more sweep tests.  They seem to work fine when left and right are sweeping together between any limit, screen looks a bit funny for some sweeps but they work.  Run into issue where program either lags or starts to crash with holding one sweep and sweeping the other from limits.  Will test more in actual programs. 2 hours.<br>Working with Michael to find the source of Null pointer when appending spout (was caused by removing spout in text file) Now we are looking into the issue where Reflections of Earth the modules are not loading correctly. 2 hour.<br>Working with Michael on fixing the colors and trying to find source of spout errors. 1 hour. = 5 total
 
-4/7/15 Worked on milestone 3. 1 hour.
+4/7/15 Worked on milestone 3. 2 hour.
 
 4/8/15 Finished preparing for milestone 3 presentation. 1 hour.
 
