@@ -75,4 +75,4 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 4/8/15 Finished preparing for milestone 3 presentation. 1 hour.
 
-4/9/15 Working on fixing sweeps. 3 hours.<br>Looking into trying to drag colors over multiple rows of the lighting timeline.  It doesn't look like the way JavaJF uses the timeline you cannot drag over multiple unfortunately. 1 hour.<br>Testing Fade features that are already in place with the program. 2 hours. = 6 hours total
+4/9/15 Working on fixing sweeps. 4 hours.<br>Looking into trying to drag colors over multiple rows of the lighting timeline.  It doesn't look like the way JavaJF uses the timeline you cannot drag over multiple unfortunately. 1 hour.<br>Testing Fade features that are already in place with the program. 2 hours. = 7 hours total
