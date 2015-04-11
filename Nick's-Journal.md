@@ -53,6 +53,7 @@ Journal
 
 4/8 3:00 to 4:00: Worked on Milestone 3
 
-4/10 3:30 to 5:00: Meeting with Sponsor
-     6:00 to 7:00: Commented Code
-     8:00 to 9:00: More commenting and fixed opening a second music file
+4/10 3:30 to 5:00: Meeting with Sponsor  
+     6:00 to 7:00: Commented Code  
+     8:00 to 9:00: More commenting and fixed opening a second music file  
+     10:00 to 10:30: Temporary fix for sliders not enabling upon music loading
