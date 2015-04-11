@@ -54,3 +54,4 @@ Journal
 4/8 3:00 to 4:00: Worked on Milestone 3
 
 4/10 6:00 to 7:00: Commented Code
+     8:00 to 9:00: More commenting and fixed opening a second music file
