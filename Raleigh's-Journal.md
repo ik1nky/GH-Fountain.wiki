@@ -79,4 +79,6 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 4/10/15 Trying to piece together fading, it seems to be a mess at the moment.  It will show correctly on the timeline when you first right click and select fading.  It does not show on the fountain simulation though there are functions built in to set opacity which displays fading.  Saving seems to work but it likes to append the fading command at the end of the time period selected not in the beginning, it also will not reload the fade back to the lighting timeline. 2 hours.<br>Cleaning up some code. 1 hour.<br>Meeting with client. 2 hours. = 5 hours total.
 
-4/12/15 Cleaning code to have uniform style, removing unnecessary or commented out code, commenting were needed. 2 hours.
+4/11/15 Testing creation of new programs to evaluate where our program is at for future development. 3 hours.
+
+4/12/15 Cleaning code to have uniform style, removing unnecessary or commented out code, commenting were needed. 3 hours.
