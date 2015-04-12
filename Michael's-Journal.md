@@ -46,3 +46,6 @@
 **3:30pm - 4:30pm** Meeting with sponsor.<br><br>
 **4/7 11:30pm - 1:00pm** Worked on keeping default light channels in the timeline when a ctl is loaded. <br>
 **5:30pm - 7:00pm** Worked on the Milestone 3 paper <br><br>
+**4/11 3:30pm - 7:30pm** Fixed issue with default channel list<br><br>
+**4/12 10:30am - 4:20pm** Fixed the wedding cake implementation, updated GUI elements, and fixed the FCW output label<br><br>
+
