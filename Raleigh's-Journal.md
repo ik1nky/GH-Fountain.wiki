@@ -83,4 +83,4 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 4/12/15 Cleaning code to have uniform style, removing unnecessary or commented out code, commenting were needed. 3 hours.
 
-4/13/15 Starting the final report. 3 hours.
+4/13/15 Starting the final report. 4 hours.
