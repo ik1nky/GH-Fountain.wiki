@@ -88,3 +88,5 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 4/15/15 Working of final report. 2 hours.
 
 4/16/15 Project day. 3 hours.
+
+4/20/15 Writing final report. 3 hours.
