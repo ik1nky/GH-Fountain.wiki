@@ -57,3 +57,5 @@ Journal
      6:00 to 7:00: Commented Code  
      8:00 to 9:00: More commenting and fixed opening a second music file  
      10:00 to 10:30: Temporary fix for sliders not enabling upon music loading
+
+4/20 11:00 to 11:30: Worked on final report.
