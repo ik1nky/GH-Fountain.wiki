@@ -91,4 +91,6 @@ https://docs.google.com/document/d/1D0tHLAHwsglNSoISJmGxsjw1JAywhoHxCSACYSXxDSc/
 
 4/20/15 Finishing the first draft. 3 hours.
 
-4/21/15 Rewriting the first draft into the final draft. 6 hours.
+4/21/15 Rewriting the first draft into the final draft and preparing for presentation. 7 hours.
+
+4/22/15 Preparing for presentation with group. 1.5 hours.
