@@ -10,10 +10,10 @@
 7. ~~Some songs load and the choreography/simulation run at 10x speed.~~<br>
 8. ~~Add a moving red line to distinguish the actuation point.~~<br>
 9. ~~Parse out 49,50,51,52 and replace with their corresponding op codes.~~<br>
-10. Errors being thrown when trying to draw spout in now program.<br>
+10. ~~Errors being thrown when trying to draw spout in now program.~~<br>
 11. ~~Error with saving newly created programs not corresponding to the lighting timeline.~~<br>
 12. ~~Light channels not being present on the timeline if they are not included within the CTL file.~~<br>
-13. Users are unable to drag across multiple light channels when painting the timeline.<br>
+13. ~~Users are unable to drag across multiple light channels when painting the timeline.~~<br>
 14. ~~The program parsing out FCWs after 7 exist on a line~~ <br>
 15. ~~Various elements not being enabled when a new CTL is created~~ <br>
 
