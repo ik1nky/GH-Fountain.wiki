@@ -53,4 +53,6 @@
 **4/17 3:30pm - 4:30pm** Meeting with sponsor<br><br>
 **4/20 8:00pm - 9:30pm** Worked on final project paper<br><br>
 **4/21 9am - 11:00am** Worked on project paper<br>
-**5pm - 8:30pm** Worked on project paper<br><br>
+**5pm - 8:30pm** Worked on project paper<br>
+**10pm-11:30pm** Started the final presentation<br><br>
+**10am - 3:30pm** Finished up the final report, video, and presentation<br><br>
