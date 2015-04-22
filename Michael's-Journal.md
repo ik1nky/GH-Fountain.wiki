@@ -48,4 +48,9 @@
 **5:30pm - 7:00pm** Worked on the Milestone 3 paper <br><br>
 **4/11 3:30pm - 7:30pm** Fixed issue with default channel list<br><br>
 **4/12 10:30am - 4:20pm** Fixed the wedding cake implementation, updated GUI elements, and fixed the FCW output label<br><br>
-
+**4/15 8:00pm - 9:00pm** Created presentation for project day.<br><br>
+**4/16 9:30am - 12:00pm** Project day<br><br>
+**4/17 3:30pm - 4:30pm** Meeting with sponsor<br><br>
+**4/20 8:00pm - 9:30pm** Worked on final project paper<br><br>
+**4/21 9am - 11:00am** Worked on project paper<br>
+**5pm - 8:30pm** Worked on project paper<br><br>
